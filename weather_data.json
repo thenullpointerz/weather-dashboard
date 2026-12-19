@@ -1,8 +1,8 @@
 {
   "current": {
-    "temperature": 24.0,
-    "weather_code": 0,
-    "wind_speed": 5.3
+    "temperature": 21.7,
+    "weather_code": 1,
+    "wind_speed": 2.5
   },
   "hourly": [
     {
